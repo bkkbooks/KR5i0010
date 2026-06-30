@@ -1,0 +1,50 @@
+canonical_identifier: bkk:krp/KR5i0010/v1
+canonical_location: https://kanripo.org/bkk/KR5i0010/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 太上黃庭內景玉經
+  identifiers:
+    alt_id:
+    - JY074
+  date: '2015-08-29 17:48:30.238837'
+  source:
+    repository: kanripo
+    path: KR5i0010
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  base_edition: CK-KZ
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: CK-KZ
+  label: 【重刊道藏輯要】
+- short: CK-KZ-jye
+- short: YP-C
+  label: 【原版道藏輯要】
+- short: KR5i0010
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0010_001.yaml, hash: 'sha256:15852886efd3980d1007dc1bbde11d72a5c1eeeb05e9c72268aa0b2c2b098514'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0010_001.markers.yaml, hash: 'sha256:50f7e0c104487f9a4875921742eef9eb2815d6b8979ff1fadbc85f1c5dfc839a'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0010_01p001a
+    span:
+    - body
+    - 0
+    - 18263
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:42439f69f7b05aeace28c28ef7140724d48cb14da572fd0b98e0386604f3f2ac
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

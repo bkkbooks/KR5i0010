@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0010/CK-KZ/v1
+canonical_location: https://kanripo.org/bkk/KR5i0010/CK-KZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上黃庭內景玉經
+  date: '2015-08-29 17:48:30.238837'
+  source:
+    repository: kanripo
+    path: KR5i0010
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: CK-KZ
+    label: 【重刊道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0010_001-CK-KZ.yaml, hash: 'sha256:c79acf1aeb0070c30fc0af24d3901402cea09a76978bb11920277f560777ba99'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0010_001-CK-KZ.markers.yaml, hash: 'sha256:9e3ee19a066905a0eda9afc32fc7b7ed15e00571cb2ace60aaa65806327d9fdd'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: CK-KZ_KR5i0010_01p001a
+    span:
+    - body
+    - 0
+    - 18263
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:1272d0f2d35419dfa9e5c2fe0d74cb7c951434b0311ccad4d0e8e609bea16117

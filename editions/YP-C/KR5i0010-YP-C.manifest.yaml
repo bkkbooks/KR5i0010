@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR5i0010/YP-C/v1
+canonical_location: https://kanripo.org/bkk/KR5i0010/YP-C/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上黃庭內景玉經
+  date: '2015-08-29 17:48:30.238837'
+  source:
+    repository: kanripo
+    path: KR5i0010
+  image_base_urls:
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+  edition:
+    short: YP-C
+    label: 【原版道藏輯要】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR5i0010_001-YP-C.yaml, hash: 'sha256:2ea4f342336a7ca20fafcbcaf7fd1660e08d72b21827f49ba1c0da926b262d01'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR5i0010_001-YP-C.markers.yaml, hash: 'sha256:900f9abcaee6b4ff711f9510772c2b9541f822e125b436eceb7bca7a442ed685'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: YP-C_KR5i0010_06weiji-02-0048b
+    span:
+    - body
+    - 0
+    - 18263
+  label: juan 001
+  type: section
+  level: 1
+hash: sha256:d5a0d49d77997d66418482b8e5d83fbdb9ede9ce7d67b74c86c074fad118387c
